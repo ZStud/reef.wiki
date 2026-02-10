@@ -34,6 +34,7 @@ Bash compatibility layer for fish shell — paste bash, it just works.
 * Hand-rolled arg parser replaces clap derive macros (43 lines → 23 lines)
 * Found and fixed _ variable leak bug during optimization
 * Zero clippy warnings
+
 (Thank you to everyone for the feedback, and thank you well written Rust crates)
 
 ### Custom Parser (In Progress)
