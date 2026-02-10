@@ -63,7 +63,7 @@ Homebrew formula
 reef confirm mode — show translation before executing
 Nix package
 
-# How It Works
+## How It Works
 
 Reef intercepts bash syntax in fish using three tiers:
 
@@ -75,7 +75,7 @@ A fish_command_not_found handler catches bash that slips past the Enter key hook
 
 If detection finds no bash syntax, reef does nothing. Native fish commands have near-zero overhead.
 
-# Contributing
+## Contributing
 
 Found a bash construct that doesn't work? Open an issue — every one becomes a test case and a fix. Optimization suggestions and PRs welcome, especially on the AST translation patterns.
 
