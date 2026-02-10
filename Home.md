@@ -78,3 +78,5 @@ If detection finds no bash syntax, reef does nothing. Native fish commands have 
 # Contributing
 
 Found a bash construct that doesn't work? Open an issue — every one becomes a test case and a fix. Optimization suggestions and PRs welcome, especially on the AST translation patterns.
+
+AI was used to help write the tests and fix my horrible comments across the codebase. Code is mine.
