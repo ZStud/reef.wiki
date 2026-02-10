@@ -47,7 +47,7 @@ Forces preprocessor workarounds for <<<, [[ && ]], (( )), &>, brace ranges
 Generates future-incompatibility warnings
 Generic-heavy AST requires 12 type aliases
 
-What v0.2 looks like:
+### What v0.2 looks like:
 
 Zero-copy AST that borrows from input (&'a str, no String allocations)
 First-class AST variants for bash-isms instead of preprocessor hacks
@@ -55,7 +55,7 @@ Target binary: ~450KB
 Better error messages
 Full control over the parse surface
 
-Planned
+### Planned
 
 cargo install reef support
 Fedora/RPM packaging (Copr)
