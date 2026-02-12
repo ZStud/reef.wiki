@@ -122,7 +122,8 @@ A fish_command_not_found handler catches bash that slips past the Enter key hook
 
 If detection finds no bash syntax, reef does nothing. Native fish commands have nearly zero overhead, detection is a single byte scan that bails on the first non-bash character.
 
-Contributing
+## Contributing
+
 Found a bash construct that doesn't work? Open an issue — every one becomes a test case and a fix. Optimization suggestions and PRs welcome, especially on the AST translation patterns.
 
 AI was used to help write the tests and fix my horrible comments across the codebase. I also started using it to push PKGBUILDS, I'm lazy. Code is mine.
