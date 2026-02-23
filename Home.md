@@ -140,7 +140,7 @@ Reef v0.3.0 is available on every major package manager:
 |---|---|---|
 | **AUR** | `yay -S reef` | Live |
 | **crates.io** | `cargo install reef-shell` | Live |
-| **Homebrew** | `brew tap ZStud/reef && brew install reef` | Live (homebrew-core PR pending) |
+| **Homebrew** | `brew tap ZStud/reef && brew install reef` | Live (homebrew-core needs 225+ stars) |
 | **Nix flake** | `nix profile install github:ZStud/reef` | Live |
 | **nixpkgs** | `nix-env -iA nixpkgs.reef` | v0.2.0 live, v0.3.0 PR pending |
 | **Fedora/Copr** | `sudo dnf copr enable zstud/reef` | Live |
@@ -149,7 +149,7 @@ Reef v0.3.0 is available on every major package manager:
 ### Planned
 
 * Fish completions for `reef` subcommands
-* Submission to homebrew-core (PR open)
+* homebrew-core submission (needs 225+ stars or 90+ forks/watchers)
 * nixpkgs v0.3.0 update (PR open)
 
 ## How It Works
