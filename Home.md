@@ -144,7 +144,7 @@ Reef v0.3.0 is available on every major package manager:
 | **Nix flake** | `nix profile install github:ZStud/reef` | Live |
 | **nixpkgs** | `nix-env -iA nixpkgs.reef` | v0.2.0 live, v0.3.0 PR pending |
 | **Fedora/Copr** | `sudo dnf copr enable zstud/reef` | Live |
-| **Debian/Ubuntu PPA** | `sudo add-apt-repository ppa:zstud/reef` | Live |
+| **Debian/Ubuntu** | — | Not viable (Ubuntu ships Rust 1.82, reef needs 1.85+ for edition 2024) |
 
 ### Planned
 
